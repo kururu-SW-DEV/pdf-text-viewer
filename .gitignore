@@ -1,0 +1,18 @@
+# Bundled offline dependencies & build outputs
+libs/
+build/
+dist/
+*.exe
+*.spec
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local user config & OS files
+.pdf_text_viewer_config.json
+.DS_Store
+Thumbs.db
